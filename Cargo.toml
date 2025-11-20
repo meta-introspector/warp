@@ -74,13 +74,13 @@ compression = ["compression-brotli", "compression-gzip"]
 compression-brotli = ["async-compression/brotli"]
 compression-gzip = ["async-compression/deflate", "async-compression/gzip"]
 
-[profile.release]
-codegen-units = 1
-incremental = false
+# [profile.release]
+# codegen-units = 1
+# incremental = false
 
-[profile.bench]
-codegen-units = 1
-incremental = false
+# [profile.bench]
+# codegen-units = 1
+# incremental = false
 
 
 [[example]]
