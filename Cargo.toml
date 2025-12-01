@@ -55,7 +55,7 @@ pin-project = "1.0"
 pretty_env_logger = "0.5"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tracing-log = "0.2"
-serde_derive = "1.0"
+serde_derive = { workspace = true }
 handlebars = "6.0"
 tokio = { version = "1.0", features = ["macros", "rt-multi-thread", "signal"] }
 tokio-stream = "0.1.1"
